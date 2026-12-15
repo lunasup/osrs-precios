@@ -15771,7 +15771,10 @@
     },
     "tons": null,
     "neer": null,
-    "bald": null,
+    "bald": {
+     "value": 1449.0,
+     "note": "Website bald.gg/guaranteed-drops. Revisión 2026-12-15: precio garantizado publicado $1,449."
+    },
     "lorax": null,
     "elite": null,
     "kings": null
@@ -16365,7 +16368,10 @@
     },
     "tons": null,
     "neer": null,
-    "bald": null,
+    "bald": {
+     "value": 4000.0,
+     "note": "Website bald.gg/guaranteed-drops (ToB). Revisión 2026-12-15: precio garantizado publicado $4,000."
+    },
     "lorax": null,
     "elite": {
      "value": 2700.0,
@@ -17052,7 +17058,10 @@
     },
     "tons": null,
     "neer": null,
-    "bald": null,
+    "bald": {
+     "value": 6000.0,
+     "note": "Website bald.gg/guaranteed-drops (Mega Raids). Revisión 2026-12-15: precio garantizado publicado $6,000."
+    },
     "lorax": null,
     "elite": {
      "value": 2430.0,
